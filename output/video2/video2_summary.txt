@@ -1,0 +1,6 @@
+Video: video2
+Average optical flow magnitude over processed frames: 0.4351
+Max optical flow magnitude mean over processed frames: 5.3345
+Number of tracked points: 10
+Mean validation pixel error: 16.7930
+Max validation pixel error: 52.8395

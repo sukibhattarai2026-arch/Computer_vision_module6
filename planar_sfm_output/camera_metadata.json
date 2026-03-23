@@ -1,0 +1,46 @@
+[
+  {
+    "image": "view1.jpg",
+    "camera_position_label": "front-left",
+    "distance_to_object_cm": 50,
+    "yaw_deg": -25,
+    "pitch_deg": -10,
+    "roll_deg": 0,
+    "camera_model": "fill_this",
+    "focal_length_mm": "fill_this_or_exif",
+    "sensor_or_image_notes": "fill_this"
+  },
+  {
+    "image": "view2.jpg",
+    "camera_position_label": "front-right",
+    "distance_to_object_cm": 50,
+    "yaw_deg": 25,
+    "pitch_deg": -8,
+    "roll_deg": 0,
+    "camera_model": "fill_this",
+    "focal_length_mm": "fill_this_or_exif",
+    "sensor_or_image_notes": "fill_this"
+  },
+  {
+    "image": "view3.jpg",
+    "camera_position_label": "top-left",
+    "distance_to_object_cm": 55,
+    "yaw_deg": -20,
+    "pitch_deg": -25,
+    "roll_deg": 0,
+    "camera_model": "fill_this",
+    "focal_length_mm": "fill_this_or_exif",
+    "sensor_or_image_notes": "fill_this"
+  },
+  {
+    "image": "view4.jpg",
+    "camera_position_label": "top-right",
+    "distance_to_object_cm": 55,
+    "yaw_deg": 20,
+    "pitch_deg": -25,
+    "roll_deg": 0,
+    "camera_model": "fill_this",
+    "focal_length_mm": "fill_this_or_exif",
+    "sensor_or_image_notes": "fill_this"
+  }
+]
